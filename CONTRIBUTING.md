@@ -1,8 +1,8 @@
 # Contributing to Project Sentinel
 
-Thanks for wanting to help out!
+Thanks for wanting to help out! Feel free to lend a helping hand.
 
-## Getting Started
+## Getting :
 
 1. Fork the repo
 2. Clone your fork
